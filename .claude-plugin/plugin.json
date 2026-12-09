@@ -1,10 +1,10 @@
 {
   "name": "tadween",
-  "version": "1.0.0",
-  "description": "Plan, draft, schedule and publish social media posts from Claude with Tadween, in English and Arabic.",
+  "version": "1.0.1",
+  "description": "Plan, draft, schedule and publish social media posts from Claude with Tadween, in any language.",
   "author": {
     "name": "Xerk LLC",
-    "email": "support@xerk.io",
+    "email": "support@tadween.app",
     "url": "https://tadween.app"
   },
   "homepage": "https://tadween.app/claude",
